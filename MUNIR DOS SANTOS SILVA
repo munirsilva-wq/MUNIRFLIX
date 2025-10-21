@@ -1,0 +1,90 @@
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Chakra Petch -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>PRETÃOFLIX</title>
+    <style>
+        /* Custom styles to apply the Chakra Petch font */
+        body {
+            font-family: 'Chakra Petch', sans-serif;
+            background-color: #111827; /* A dark gray background */
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-white">
+
+    <!-- Header Section -->
+    <header class="w-full bg-black/80 backdrop-blur-sm shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <h1 class="text-3xl md:text-4xl font-bold text-red-600 text-center tracking-widest uppercase">
+                PRETÃOFLIX
+            </h1>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <!-- Featured Content Section -->
+        <section class="chamada mb-12 rounded-lg overflow-hidden bg-gray-800/50 p-6 md:p-8">
+            <div class="ss="chamada-texto flex-1 text-center lg:text-left">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-4 text-shadow">ATRAVÉS DO ARANHAVERSO</h1>
+…    </main>
+
+</body>
+
+</html>flex flex-col lg:flex-row items-center gap-8">
+                <!-- Text Content -->
+                <div class="chamada-texto flex-1 text-center lg:text-left">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-4 text-shadow">ATRAVÉS DO ARANHAVERSO</h1>
+                    <p class="inline-block bg-red-600 text-white px-4 py-1 rounded-full text-sm font-semibold tracking-wider">#homem-aranha</p>
+                </div>
+
+                <!-- YouTube Video Player -->
+                <div class="w-full lg:w-1/2 aspect-video rounded-lg overflow-hidden shadow-2xl shadow-red-500/20">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/gt_fAE1Eg2Q?si=EEv-tsY_b1B2OwKE"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Section -->
+        <section class="categoria">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 border-l-4 border-red-600 pl-4">Filmes e séries</h2>
+            <!-- Responsive Grid for Videos -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+                <!-- Video Thumbnail 1 -->
+                <a href="https://www.youtube.com/watch?v=cs15QqG6Gjc" target="_blank" class="block group rounded-lg overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105 hover:shadow-red-500/40">
+                    <img src="https://img.youtube.com/vi/cs15QqG6Gjc/maxresdefault.jpg" alt="Video Thumbnail" class="w-full h-full object-cover"/>
+                </a>
+                <!-- Video Thumbnail 2 -->
+                <a href="https://www.youtube.com/watch?v=nCmIwcycUJ8" target="_blank" class="block group rounded-lg overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105 hover:shadow-red-500/40">
+                    <img src="https://img.youtube.com/vi/nCmIwcycUJ8/maxresdefault.jpg" alt="Video Thumbnail" class="w-full h-full object-cover"/>
+                </a>
+                <!-- Video Thumbnail 3 -->
+                <a href="https://www.youtube.com/watch?v=FvRmEapoHRc" target="_blank" class="block group rounded-lg overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105 hover:shadow-red-500/40">
+                    <img src="https://img.youtube.com/vi/FvRmEapoHRc/maxresdefault.jpg" alt="Video Thumbnail" class="w-full h-full object-cover"/>
+                </a>
+                <!-- Video Thumbnail 4 -->
+                <a href="https://www.youtube.com/watch?v=Ipkw_hWW-Hw" target="_blank" class="block group rounded-lg overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105 hover:shadow-red-500/40">
+                    <img src="https://img.youtube.com/vi/Ipkw_hWW-Hw/maxresdefault.jpg" alt="Video Thumbnail" class="w-full h-full object-cover"/>
+                </a>
+                <!-- Video Thumbnail 5 -->
+                <a href="https://www.youtube.com/watch?v=d4DzMNGoyis" target="_blank" class="block group rounded-lg overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105 hover:shadow-red-500/40">
+                    <img src="https://img.youtube.com/vi/d4DzMNGoyis/maxresdefault.jpg" alt="Video Thumbnail" class="w-full h-full object-cover"/>
+                </a>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
